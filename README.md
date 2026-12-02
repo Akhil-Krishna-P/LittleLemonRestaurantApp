@@ -41,7 +41,6 @@ LittleLemon/
 │   ├── manage.py
 │   ├── requirements.txt
 │   ├── .env.example
-│   └── .env
 ├── frontend/
 │   ├── src/
 │   ├── package.json
